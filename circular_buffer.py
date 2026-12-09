@@ -11,11 +11,11 @@ class CircularBuffer:
     if self.count == self.capacity:
       self.head = (self.head + 1) % self.capacity
     else:
-    self.count += 1
+      self.count += 1
 
   def to_list(self):
     result = []
-    for offset to range(offset.count):
+    for offset in range(self.count):
       index = (self.head + offset) % self.capacity
       result.append(self.buffer[index])
     return result

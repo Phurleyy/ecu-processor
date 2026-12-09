@@ -1,5 +1,5 @@
 import unittest
-from circular_buffer import Circularbuffer
+from circular_buffer import CircularBuffer
 
 class testCircularBuffer(unittest.TestCase):
   def test_append_and_to_list(self):
